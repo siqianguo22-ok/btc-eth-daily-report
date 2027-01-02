@@ -1,0 +1,31 @@
+{
+  "window": {
+    "start": "2027-01-01T08:00:00+08:00",
+    "end": "2027-01-02T08:00:00+08:00",
+    "note": "北京时间，24 小时窗口 [start, end)；数据源优先级 gateio > coinbase > kraken"
+  },
+  "data": {
+    "BTC": {
+      "high": 49652.3,
+      "high_time": "01-01 19:00",
+      "low": 47024.1,
+      "low_time": "01-02 07:00",
+      "first_open": 49270.8,
+      "last_close": 47579.1,
+      "change_pct": -3.43,
+      "bars": 24,
+      "source": "gateio"
+    },
+    "ETH": {
+      "high": 1629.6,
+      "high_time": "01-02 01:00",
+      "low": 1542.87,
+      "low_time": "01-02 07:00",
+      "first_open": 1594.56,
+      "last_close": 1562.97,
+      "change_pct": -1.98,
+      "bars": 24,
+      "source": "gateio"
+    }
+  }
+}
